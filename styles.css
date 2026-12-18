@@ -55,7 +55,7 @@ p {
 h1,h2,h3,.brand {
   font-family:Impact,'Arial Narrow','Haettenschweiler',Arial,sans-serif;
   font-stretch:condensed;
-  font-weight:810;
+  font-weight:400;
   text-transform:uppercase;
   letter-spacing:-.025em;
 }
@@ -808,18 +808,79 @@ h3 {
   }
 }
 
-h1,h2,h3 {
-  -webkit-text-stroke:.009em var(--heading-edge,#f5f4f2);
+/* Programas */
+.programs {
+  background:#fff;
 }
 
-.hero,.split {
-  --heading-edge:#131313;
+.program-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
 }
 
-.contact {
-  --heading-edge:#1b1b1b;
+.program {
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:32px 30px;
+  background:var(--paper);
+  border-top:4px solid var(--red);
 }
 
-.service,.formbox {
-  --heading-edge:#fff;
+.program h3 {
+  margin-bottom:14px;
+}
+
+.program p {
+  color:#555;
+  font-size:15px;
+}
+
+.program .checklist {
+  margin:22px 0;
+}
+
+.program .checklist li {
+  align-items:flex-start;
+  line-height:1.5;
+}
+
+.program .btn {
+  margin-top:auto;
+}
+
+@media(max-width:950px) {
+  .program-grid {
+    grid-template-columns:1fr;
+  }
+}
+
+@media(max-width:720px) {
+  .program {
+    padding:26px 23px;
+  }
+}
+
+/* Con cinco enlaces, el menú necesita menos espacio en pantallas medianas. */
+.nav a,.nav-btn {
+  white-space:nowrap;
+}
+
+@media(max-width:1100px) {
+  .nav {
+    gap:18px;
+  }
+}
+
+@media(max-width:950px) {
+  .header .nav-btn {
+    display:none;
+  }
+}
+
+@media(max-width:720px) {
+  .nav {
+    gap:0;
+  }
 }
